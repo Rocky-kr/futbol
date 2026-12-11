@@ -10,7 +10,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-title: 'FUTBOL.KR',
+title: 'FUTBOL',
 tagline: 'All About Barça',
   favicon: 'img/favicon.ico',
 
@@ -83,7 +83,7 @@ projectName: 'futbol',
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: 'FUTBOL.KR',
+        title: 'FUTBOL',
         items: [
           {
             type: 'docSidebar',
@@ -98,7 +98,7 @@ projectName: 'futbol',
 
 footer: {
   style: 'dark',
-  copyright: `Copyright © ${new Date().getFullYear()} FUTBOL.KR. All rights reserved.`,
+  copyright: `Copyright © ${new Date().getFullYear()} FUTBOL. All rights reserved.`,
 },
       prism: {
         theme: prismThemes.github,

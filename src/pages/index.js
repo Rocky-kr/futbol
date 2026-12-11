@@ -7,12 +7,12 @@ export default function Home() {
   return (
     <Layout
       title="All About Barça"
-      description="FUTBOL.KR - 축구 뉴스와 아카이브">
+      description="FUTBOL - 축구 뉴스와 아카이브">
 
       <header className="hero hero--primary text--center">
         <div className="container">
           <Heading as="h1" className="hero__title">
-            FUTBOL.KR
+            FUTBOL
           </Heading>
           <p className="hero__subtitle">
             All About Barça
