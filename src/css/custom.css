@@ -1,30 +1,63 @@
-/**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
- */
+/* FUTBOL.KR - Blaugrana Theme */
 
-/* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-color-primary: #004d98;
+  --ifm-color-primary-dark: #004589;
+  --ifm-color-primary-darker: #004181;
+  --ifm-color-primary-darkest: #00366a;
+  --ifm-color-primary-light: #0055a7;
+  --ifm-color-primary-lighter: #0059af;
+  --ifm-color-primary-lightest: #0064c6;
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
+/* Dark Mode */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
+  --ifm-color-primary: #70b5ff;
+  --ifm-color-primary-dark: #4fa4ff;
+  --ifm-color-primary-darker: #3999ff;
+  --ifm-color-primary-darkest: #087fff;
+  --ifm-color-primary-light: #91c6ff;
+  --ifm-color-primary-lighter: #a2cfff;
+  --ifm-color-primary-lightest: #c4e0ff;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Navigation Bar */
+.navbar {
+  background-color: #101c42;
+  --ifm-navbar-link-color: #ffffff;
+  --ifm-navbar-link-hover-color: #ffed02;
+  --ifm-navbar-link-active-color: #ffed02;
+}
+
+.navbar__brand {
+  color: #ffffff;
+}
+
+.navbar__brand:hover {
+  color: #ffed02;
+}
+
+.navbar__toggle {
+  color: #ffffff;
+}
+
+/* Homepage Banner */
+.hero--primary {
+  background: linear-gradient(110deg, #004d98, #a50044);
+  color: #ffffff;
+}
+
+/* Homepage Button */
+.hero .button--secondary {
+  background-color: #ffed02;
+  border-color: #ffed02;
+  color: #101c42;
+}
+
+/* Footer */
+.footer--dark {
+  --ifm-footer-background-color: #101c42;
 }

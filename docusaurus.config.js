@@ -84,10 +84,6 @@ projectName: 'futbol',
       },
       navbar: {
         title: 'FUTBOL.KR',
-        logo: {
-          alt: 'My Site Logo',
-          alt: 'FUTBOL.KR Logo',
-        },
         items: [
           {
             type: 'docSidebar',
