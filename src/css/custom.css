@@ -86,3 +86,8 @@
   color: #101c42 !important;
   opacity: 1 !important;
 }
+
+/* Mobile sidebar title */
+[data-theme='light'] .navbar-sidebar__brand .navbar__brand {
+  color: #101c42;
+}
