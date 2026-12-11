@@ -92,6 +92,7 @@ projectName: 'futbol',
             label: '아카이브',
           },
           {to: '/blog', label: '뉴스', position: 'left'},
+          {href: 'https://bbs.futbol.kr/board', label: 'BOARD', position: 'right'},
 
         ],
       },
