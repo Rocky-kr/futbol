@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "FUTBOL.KR",
+    "description": "The title in the navbar"
+  },
+  "item.label.아카이브": {
+    "message": "아카이브",
+    "description": "Navbar item with label 아카이브"
+  },
+  "item.label.뉴스": {
+    "message": "뉴스",
+    "description": "Navbar item with label 뉴스"
+  }
+}

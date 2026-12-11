@@ -61,3 +61,28 @@
 .footer--dark {
   --ifm-footer-background-color: #101c42;
 }
+/* Always show theme toggle button */
+.navbar__items--right .clean-btn {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Always Visible Color Mode Toggle */
+.navbar__items--right button.clean-btn {
+  color: #101c42 !important;
+  background-color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar__items--right button.clean-btn svg {
+  color: #101c42 !important;
+  opacity: 1 !important;
+}
