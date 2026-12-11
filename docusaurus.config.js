@@ -83,21 +83,21 @@ projectName: 'futbol',
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: 'My Site',
+        title: 'FUTBOL.KR',
         logo: {
           alt: 'My Site Logo',
-          src: 'img/logo.svg',
+          alt: 'FUTBOL.KR Logo',
         },
         items: [
           {
             type: 'docSidebar',
             sidebarId: 'tutorialSidebar',
             position: 'left',
-            label: 'Tutorial',
+            label: '아카이브',
           },
-          {to: '/blog', label: 'Blog', position: 'left'},
+          {to: '/blog', label: '뉴스', position: 'left'},
           {
-            href: 'https://github.com/facebook/docusaurus',
+            href: 'https://github.com/Rocky-kr/futbol',
             label: 'GitHub',
             position: 'right',
           },
