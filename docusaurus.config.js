@@ -75,13 +75,14 @@ projectName: 'futbol',
   ],
 
   plugins: [
-    function sharedThemePreference() {
+    function sharedThemePreference({siteStorage}) {
       return {
         name: 'shared-theme-preference',
         injectHtmlTags() {
           return {
             headTags: [{tagName: 'script', innerHTML: String.raw`(() => {
   const key = 'futbol_theme'
+  const storageKey = ${JSON.stringify('theme' + siteStorage.namespace)}
   const root = document.documentElement
   const valid = value => ['light', 'dark', 'system'].includes(value)
   const read = () => (document.cookie.match(/(?:^|;\s*)futbol_theme=(light|dark|system)(?:;|$)/) || [])[1]
@@ -91,8 +92,8 @@ projectName: 'futbol',
   const shared = read()
   if (shared) {
     try {
-      if (shared === 'system') localStorage.removeItem('theme')
-      else localStorage.setItem('theme', shared)
+      if (shared === 'system') localStorage.removeItem(storageKey)
+      else localStorage.setItem(storageKey, shared)
     } catch {}
   }
   new MutationObserver(() => {
