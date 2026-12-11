@@ -61,30 +61,20 @@
 .footer--dark {
   --ifm-footer-background-color: #101c42;
 }
-/* Always show theme toggle button */
-.navbar__items--right .clean-btn {
-  opacity: 1 !important;
-  visibility: visible !important;
-}
-
-/* Always Visible Color Mode Toggle */
-.navbar__items--right button.clean-btn {
-  color: #101c42 !important;
-  background-color: #ffffff !important;
-  opacity: 1 !important;
-  visibility: visible !important;
-  border: 1px solid rgba(255, 255, 255, 0.8);
-  border-radius: 50%;
-  width: 2rem;
-  height: 2rem;
+/* Top bar color mode switch */
+.navbar__items--right > div > button.clean-btn[title][aria-label] {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  background-color: transparent;
+  border: 0;
+  color: #fff;
 }
 
-.navbar__items--right button.clean-btn svg {
-  color: #101c42 !important;
-  opacity: 1 !important;
+.navbar__items--right > div > button.clean-btn[title][aria-label] svg {
+  color: inherit;
+  width: 24px;
+  height: 24px;
 }
 
 /* Mobile sidebar title */
@@ -101,20 +91,6 @@
     width: 44px;
     height: 44px;
     margin-inline-start: auto;
-  }
-
-  .navbar__items--right > div > button.clean-btn[title][aria-label] {
-    width: 44px;
-    height: 44px;
-    background-color: transparent !important;
-    border: 0;
-    color: #fff !important;
-  }
-
-  .navbar__items--right > div > button.clean-btn[title][aria-label] svg {
-    color: inherit !important;
-    width: 24px;
-    height: 24px;
   }
 
   .navbar-sidebar__brand > div:has(> button.clean-btn[title][aria-label]) {
