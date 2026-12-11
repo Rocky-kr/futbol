@@ -12,7 +12,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 const config = {
 title: 'FUTBOL.KR',
 tagline: 'All About Barça',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/futbol.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
