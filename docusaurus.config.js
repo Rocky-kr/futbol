@@ -74,6 +74,38 @@ projectName: 'futbol',
     ],
   ],
 
+  plugins: [
+    function sharedThemePreference() {
+      return {
+        name: 'shared-theme-preference',
+        injectHtmlTags() {
+          return {
+            headTags: [{tagName: 'script', innerHTML: String.raw`(() => {
+  const key = 'futbol_theme'
+  const root = document.documentElement
+  const valid = value => ['light', 'dark', 'system'].includes(value)
+  const read = () => (document.cookie.match(/(?:^|;\s*)futbol_theme=(light|dark|system)(?:;|$)/) || [])[1]
+  const write = choice => {
+    document.cookie = key + '=' + choice + '; Domain=futbol.kr; Path=/; Max-Age=31536000; Secure; SameSite=Lax'
+  }
+  const shared = read()
+  if (shared) {
+    try {
+      if (shared === 'system') localStorage.removeItem('theme')
+      else localStorage.setItem('theme', shared)
+    } catch {}
+  }
+  new MutationObserver(() => {
+    const choice = root.dataset.themeChoice
+    if (valid(choice) && read() !== choice) write(choice)
+  }).observe(root, {attributes: true, attributeFilter: ['data-theme-choice']})
+})()`}],
+          };
+        },
+      };
+    },
+  ],
+
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
